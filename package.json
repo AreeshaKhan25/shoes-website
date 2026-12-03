@@ -1,0 +1,24 @@
+{
+  "name": "shoes-website",
+  "version": "1.0.0",
+  "description": "StrideLab - Modern Shoes Storefront built with Express, EJS, HTML, CSS, and JS",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "shoes",
+    "ecommerce",
+    "express",
+    "ejs",
+    "nodejs"
+  ],
+  "author": "Areesha",
+  "license": "MIT",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1"
+  }
+}

@@ -1,0 +1,108 @@
+<%- include('partials/header') %>
+
+<main>
+  <% if (flash) { %>
+    <div class="container flash-wrap">
+      <div class="flash-banner flash-<%= flash.type %>" role="status">
+        <span><%= flash.message %></span>
+        <button type="button" class="flash-close" aria-label="Dismiss message">&times;</button>
+      </div>
+    </div>
+  <% } %>
+
+  <!-- Hero Slider Section -->
+  <section class="hero-slider-section" aria-label="Featured Shoes Slider">
+    <div class="container">
+      <div class="slider-shell" id="heroSlider">
+        <div class="slider-track">
+          <% shoes.forEach((shoe, index) => { %>
+            <article class="slide <%= index === 0 ? 'is-active' : '' %>" data-slide-index="<%= index %>" aria-hidden="<%= index === 0 ? 'false' : 'true' %>">
+              <div class="slide-content">
+                <span class="slide-eyebrow" style="--accent: <%= shoe.accent %>"><%= shoe.category %></span>
+                <h1><%= shoe.slideHeadline %></h1>
+                <p class="slide-subtext"><%= shoe.slideSubtext %></p>
+                <div class="slide-meta">
+                  <span class="slide-shoe-name"><%= shoe.name %></span>
+                  <span class="slide-price">$<%= shoe.price %></span>
+                </div>
+                <div class="slide-cta-row">
+                  <a href="/shoes/<%= shoe.slug %>" class="btn btn-primary btn-lg">Explore <%= shoe.name %></a>
+                  <a href="#collection" class="btn btn-ghost btn-lg">View All 3 Shoes</a>
+                </div>
+              </div>
+              <div class="slide-visual">
+                <div class="slide-glow" style="background: radial-gradient(circle, <%= shoe.accent %>26 0%, transparent 68%);"></div>
+                <img src="<%= shoe.image %>" alt="<%= shoe.name %> studio product view" loading="<%= index === 0 ? 'eager' : 'lazy' %>" />
+              </div>
+            </article>
+          <% }); %>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+          <div class="slider-dots" role="tablist" aria-label="Slide pagination">
+            <% shoes.forEach((shoe, index) => { %>
+              <button
+                type="button"
+                class="slider-dot <%= index === 0 ? 'is-active' : '' %>"
+                data-slide-to="<%= index %>"
+                aria-label="Go to slide <%= index + 1 %>: <%= shoe.name %>"
+                aria-selected="<%= index === 0 ? 'true' : 'false' %>">
+              </button>
+            <% }); %>
+          </div>
+
+          <div class="slider-arrows">
+            <span class="slider-counter" id="sliderCounter">01 / 0<%= shoes.length %></span>
+            <button type="button" class="slider-arrow" id="sliderPrev" aria-label="Previous slide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button type="button" class="slider-arrow" id="sliderNext" aria-label="Next slide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Shoe Listing Section -->
+  <section class="collection-section" id="collection" aria-labelledby="collectionHeading">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Signature Lineup</span>
+          <h2 id="collectionHeading">Featured Footwear Collection</h2>
+        </div>
+        <p class="section-subtitle">Select any shoe below to view specifications, sizing, and colorways.</p>
+      </div>
+
+      <div class="shoe-grid">
+        <% shoes.forEach((shoe) => { %>
+          <a href="/shoes/<%= shoe.slug %>" class="shoe-card" aria-label="Open details for <%= shoe.name %>">
+            <div class="shoe-card-media">
+              <span class="shoe-badge"><%= shoe.badge %></span>
+              <img src="<%= shoe.image %>" alt="<%= shoe.name %>" loading="lazy" />
+            </div>
+            <div class="shoe-card-body">
+              <div class="shoe-card-top">
+                <span class="shoe-category"><%= shoe.category %></span>
+                <span class="shoe-rating" aria-label="Rated <%= shoe.rating %> out of 5">
+                  &#9733; <%= shoe.rating %>
+                </span>
+              </div>
+              <h3 class="shoe-title"><%= shoe.name %></h3>
+              <p class="shoe-tagline"><%= shoe.tagline %></p>
+              <div class="shoe-card-footer">
+                <span class="shoe-price">$<%= shoe.price %></span>
+                <span class="shoe-cta">View Details &rarr;</span>
+              </div>
+            </div>
+          </a>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+</main>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,112 @@
+<%- include('partials/header') %>
+
+<main class="detail-main">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">&larr; Back to All Shoes</a>
+      <span>/</span>
+      <span><%= shoe.category %></span>
+      <span>/</span>
+      <span class="current"><%= shoe.name %></span>
+    </nav>
+
+    <section class="detail-layout">
+      <div class="detail-gallery">
+        <div class="detail-image-frame">
+          <span class="shoe-badge"><%= shoe.badge %></span>
+          <img src="<%= shoe.image %>" alt="<%= shoe.name %> product detail" />
+        </div>
+      </div>
+
+      <div class="detail-info">
+        <div class="detail-meta-row">
+          <span class="shoe-category"><%= shoe.category %></span>
+          <span class="detail-rating">&#9733; <%= shoe.rating %> (<%= shoe.reviews %> reviews)</span>
+        </div>
+
+        <h1 class="detail-title"><%= shoe.name %></h1>
+        <p class="detail-price">$<%= shoe.price %>.00</p>
+        <p class="detail-description"><%= shoe.description %></p>
+
+        <div class="detail-selector-block">
+          <span class="selector-label">Colorway: <strong id="selectedColorLabel"><%= shoe.colors[0] %></strong></span>
+          <div class="color-options" role="radiogroup" aria-label="Select colorway">
+            <% shoe.colors.forEach((color, idx) => { %>
+              <button
+                type="button"
+                class="option-pill color-pill <%= idx === 0 ? 'is-selected' : '' %>"
+                data-color="<%= color %>">
+                <%= color %>
+              </button>
+            <% }); %>
+          </div>
+        </div>
+
+        <div class="detail-selector-block">
+          <span class="selector-label">Select Size (US): <strong id="selectedSizeLabel">US 9</strong></span>
+          <div class="size-grid" role="radiogroup" aria-label="Select shoe size">
+            <% shoe.sizes.forEach((size) => { %>
+              <button
+                type="button"
+                class="size-btn <%= size === 9 ? 'is-selected' : '' %>"
+                data-size="US <%= size %>">
+                <%= size %>
+              </button>
+            <% }); %>
+          </div>
+        </div>
+
+        <div class="detail-actions">
+          <button type="button" class="btn btn-primary btn-lg btn-add-bag" id="addToBagBtn" data-shoe-name="<%= shoe.name %>">
+            Add to Bag — $<%= shoe.price %>
+          </button>
+          <a href="/" class="btn btn-outline btn-lg">Back to Store</a>
+        </div>
+
+        <div class="bag-feedback" id="bagFeedback" role="status" aria-live="polite" hidden></div>
+
+        <div class="specs-card">
+          <h2>Technical Specifications</h2>
+          <dl class="specs-list">
+            <% shoe.specs.forEach((spec) => { %>
+              <div class="spec-row">
+                <dt><%= spec.label %></dt>
+                <dd><%= spec.value %></dd>
+              </div>
+            <% }); %>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="related-section" aria-labelledby="relatedHeading">
+      <div class="section-header">
+        <h2 id="relatedHeading">More Shoes in the Collection</h2>
+        <a href="/#collection" class="section-link">View All &rarr;</a>
+      </div>
+      <div class="shoe-grid shoe-grid-2">
+        <% relatedShoes.forEach((item) => { %>
+          <a href="/shoes/<%= item.slug %>" class="shoe-card">
+            <div class="shoe-card-media">
+              <span class="shoe-badge"><%= item.badge %></span>
+              <img src="<%= item.image %>" alt="<%= item.name %>" loading="lazy" />
+            </div>
+            <div class="shoe-card-body">
+              <div class="shoe-card-top">
+                <span class="shoe-category"><%= item.category %></span>
+                <span class="shoe-rating">&#9733; <%= item.rating %></span>
+              </div>
+              <h3 class="shoe-title"><%= item.name %></h3>
+              <div class="shoe-card-footer">
+                <span class="shoe-price">$<%= item.price %></span>
+                <span class="shoe-cta">View Details &rarr;</span>
+              </div>
+            </div>
+          </a>
+        <% }); %>
+      </div>
+    </section>
+  </div>
+</main>
+
+<%- include('partials/footer') %>

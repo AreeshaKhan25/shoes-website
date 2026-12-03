@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= title %></title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo First -->
+      <a href="/" class="brand-logo" aria-label="STRIDELAB Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="#111214"/>
+            <path d="M8 23.5C11.5 23.5 14.5 19.5 17.5 15.5C19.5 12.8 22.2 11.5 28 11.5" stroke="#FF5A36" stroke-width="3" stroke-linecap="round"/>
+            <path d="M8 24.5H27.5" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">STRIDE<span>LAB</span></span>
+      </a>
+
+      <!-- Navigation / Auth Buttons -->
+      <nav class="header-actions" aria-label="Account navigation">
+        <% if (currentUser) { %>
+          <span class="user-pill" title="Signed in as <%= currentUser.email %>">
+            <span class="user-dot"></span>
+            Hi, <%= currentUser.name.split(' ')[0] %>
+          </span>
+          <form action="/logout" method="POST" class="inline-form">
+            <button type="submit" class="btn btn-outline">Log Out</button>
+          </form>
+        <% } else { %>
+          <a href="/login" class="btn btn-outline <%= currentPath === '/login' ? 'is-active' : '' %>">Log In</a>
+          <a href="/signup" class="btn btn-primary <%= currentPath === '/signup' ? 'is-active' : '' %>">Sign Up</a>
+        <% } %>
+      </nav>
+    </div>
+  </header>

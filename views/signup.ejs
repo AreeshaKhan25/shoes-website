@@ -1,0 +1,112 @@
+<%- include('partials/header') %>
+
+<main class="auth-main">
+  <div class="container auth-container">
+    <section class="auth-card auth-card-wide" aria-labelledby="signupHeading">
+      <div class="auth-card-header">
+        <span class="section-kicker">Join STRIDELAB</span>
+        <h1 id="signupHeading">Sign Up</h1>
+        <p>Create your account to unlock early drops and saved sizing.</p>
+      </div>
+
+      <form action="/signup" method="POST" class="auth-form" id="signupForm" novalidate>
+        <div class="form-group <%= errors && errors.name ? 'has-error' : '' %>">
+          <label for="signupName">Full Name</label>
+          <input
+            type="text"
+            id="signupName"
+            name="name"
+            value="<%= values && values.name ? values.name : '' %>"
+            placeholder="Alex Morgan"
+            autocomplete="name"
+            required
+          />
+          <p class="field-error" id="signupNameError"><%= errors && errors.name ? errors.name : '' %></p>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group <%= errors && errors.email ? 'has-error' : '' %>">
+            <label for="signupEmail">Email</label>
+            <input
+              type="email"
+              id="signupEmail"
+              name="email"
+              value="<%= values && values.email ? values.email : '' %>"
+              placeholder="alex@example.com"
+              autocomplete="email"
+              required
+            />
+            <p class="field-error" id="signupEmailError"><%= errors && errors.email ? errors.email : '' %></p>
+          </div>
+
+          <div class="form-group <%= errors && errors.phone ? 'has-error' : '' %>">
+            <label for="signupPhone">Phone Number</label>
+            <input
+              type="tel"
+              id="signupPhone"
+              name="phone"
+              value="<%= values && values.phone ? values.phone : '' %>"
+              placeholder="+1 555 234 5678"
+              autocomplete="tel"
+              required
+            />
+            <p class="field-error" id="signupPhoneError"><%= errors && errors.phone ? errors.phone : '' %></p>
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group <%= errors && errors.password ? 'has-error' : '' %>">
+            <label for="signupPassword">Password</label>
+            <div class="password-input-wrap">
+              <input
+                type="password"
+                id="signupPassword"
+                name="password"
+                placeholder="Min 8 chars, Aa1"
+                autocomplete="new-password"
+                required
+              />
+              <button type="button" class="toggle-password" data-target="signupPassword" aria-label="Show password">
+                Show
+              </button>
+            </div>
+            <p class="field-error" id="signupPasswordError"><%= errors && errors.password ? errors.password : '' %></p>
+          </div>
+
+          <div class="form-group <%= errors && errors.confirmPassword ? 'has-error' : '' %>">
+            <label for="signupConfirmPassword">Confirm Password</label>
+            <div class="password-input-wrap">
+              <input
+                type="password"
+                id="signupConfirmPassword"
+                name="confirmPassword"
+                placeholder="Re-enter password"
+                autocomplete="new-password"
+                required
+              />
+              <button type="button" class="toggle-password" data-target="signupConfirmPassword" aria-label="Show password">
+                Show
+              </button>
+            </div>
+            <p class="field-error" id="signupConfirmPasswordError"><%= errors && errors.confirmPassword ? errors.confirmPassword : '' %></p>
+          </div>
+        </div>
+
+        <p class="password-hint">
+          Password must be at least 8 characters with uppercase, lowercase, and at least one number.
+        </p>
+
+        <button type="submit" class="btn btn-primary btn-block btn-lg">Create Account</button>
+      </form>
+
+      <p class="auth-switch">
+        Already have an account? <a href="/login">Log In</a>
+      </p>
+      <p class="auth-back">
+        <a href="/">&larr; Back to Landing Page</a>
+      </p>
+    </section>
+  </div>
+</main>
+
+<%- include('partials/footer') %>
