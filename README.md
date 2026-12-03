@@ -2,6 +2,7 @@
 
 A modern footwear storefront built with **HTML, CSS, JavaScript, Node.js, Express, and EJS** (`index.js` + `routes/`), using an in-memory data layer (no external database required).
 
+**Live Demo (GitHub Pages):** [https://areeshakhan25.github.io/shoes-website/](https://areeshakhan25.github.io/shoes-website/)  
 **GitHub Repository:** [https://github.com/AreeshaKhan25/shoes-website](https://github.com/AreeshaKhan25/shoes-website)
 
 ---
@@ -164,3 +165,12 @@ shoes-website/
    ```
 2. Press **`F5`** (or open **Run and Debug** -> **Run Shoes Website (Express)**) to launch `index.js` directly using `.vscode/launch.json`.
 3. `.vscode/settings.json` automatically enables HTML syntax highlighting and Emmet completions inside `.ejs` files.
+
+---
+
+## GitHub Pages Deployment (Static Version)
+
+GitHub Pages only hosts static HTML/CSS/JS files and does not execute a Node.js/Express backend. To keep the Express + EJS app intact on `main` while providing a live site on GitHub Pages:
+
+- `scripts/build-pages.js` (`npm run build:pages`) renders the EJS templates into static HTML pages inside `dist-pages/` and includes `public/js/static-auth.js` so Sign Up (`signup.html` → `login.html`), Log In (`login.html` → `index.html`), and session state work in the browser via `localStorage`.
+- The generated `dist-pages/` output is published to the **`gh-pages`** branch and served at [https://areeshakhan25.github.io/shoes-website/](https://areeshakhan25.github.io/shoes-website/).
