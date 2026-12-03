@@ -142,24 +142,19 @@ router.post('/signup', (req, res) => {
     });
   }
 
-  const newUser = createUser({
+  createUser({
     name: values.name,
     email: values.email,
     phone: values.phone,
     password: req.body.password
   });
 
-  req.session.user = {
-    id: newUser.id,
-    name: newUser.name,
-    email: newUser.email
-  };
   req.session.flash = {
     type: 'success',
-    message: `Account created! Welcome to STRIDELAB, ${newUser.name}.`
+    message: `Account created for ${values.email}! Please log in to continue.`
   };
 
-  return res.redirect('/');
+  return res.redirect('/login');
 });
 
 router.post('/logout', (req, res) => {

@@ -45,7 +45,7 @@ A modern footwear storefront built with **HTML, CSS, JavaScript, Node.js, Expres
     - **Phone Number:** Required, 10–15 digits (allows `+`, spaces, parentheses, hyphens).
     - **Password:** Required, minimum 8 characters, must contain uppercase, lowercase, and a number.
     - **Confirm Password:** Required, must match Password.
-  - On success, signs the user in and redirects to the Landing Page (`/`).
+  - On success, creates the user account and redirects to the **Log In** page (`/login`) with a confirmation message.
 
 - **Log In (`GET/POST /login`, `views/login.ejs`):**
   - Heading + **Email** and **Password** inputs with validation and show/hide toggle.
@@ -71,7 +71,7 @@ A modern footwear storefront built with **HTML, CSS, JavaScript, Node.js, Expres
 | `GET` | `/login` | Renders the Log In page |
 | `POST` | `/login` | Validates credentials; sets session & redirects to `/` on success |
 | `GET` | `/signup` | Renders the Sign Up page |
-| `POST` | `/signup` | Validates all 5 fields; creates user, sets session & redirects to `/` |
+| `POST` | `/signup` | Validates all 5 fields; creates user & redirects to `/login` on success |
 | `POST` | `/logout` | Destroys session and redirects to `/` |
 | `GET` | `/shoes/:slug` | Renders the Shoe Detail page (`aero-pulse-x1`, `urban-drift-low`, `apex-trail-gtx`) |
 | `ALL` | `*` | Redirects unknown routes to `/` |

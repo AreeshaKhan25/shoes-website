@@ -9,6 +9,12 @@
         <p>Sign in with your email and password to access your STRIDELAB profile.</p>
       </div>
 
+      <% if (flash) { %>
+        <div class="form-alert form-alert-<%= flash.type %>" role="status">
+          <%= flash.message %>
+        </div>
+      <% } %>
+
       <% if (errors && errors.form) { %>
         <div class="form-alert form-alert-error" role="alert">
           <%= errors.form %>

@@ -880,6 +880,12 @@ a {
   border: 1px solid #fecaca;
 }
 
+.form-alert-success {
+  background: var(--success-bg);
+  color: var(--success);
+  border: 1px solid #bbf7d0;
+}
+
 .form-row-2 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
