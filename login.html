@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Log In — STRIDELAB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo First -->
+      <a href="./index.html" class="brand-logo" aria-label="STRIDELAB Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="#111214"/>
+            <path d="M8 23.5C11.5 23.5 14.5 19.5 17.5 15.5C19.5 12.8 22.2 11.5 28 11.5" stroke="#FF5A36" stroke-width="3" stroke-linecap="round"/>
+            <path d="M8 24.5H27.5" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">STRIDE<span>LAB</span></span>
+      </a>
+
+      <!-- Navigation / Auth Buttons -->
+      <nav class="header-actions" aria-label="Account navigation">
+        
+          <a href="./login.html" class="btn btn-outline is-active">Log In</a>
+          <a href="./signup.html" class="btn btn-primary ">Sign Up</a>
+        
+      </nav>
+    </div>
+  </header>
+
+
+<main class="auth-main">
+  <div class="container auth-container">
+    <section class="auth-card" aria-labelledby="loginHeading">
+      <div class="auth-card-header">
+        <span class="section-kicker">Welcome Back</span>
+        <h1 id="loginHeading">Log In</h1>
+        <p>Sign in with your email and password to access your STRIDELAB profile.</p>
+      </div>
+
+      
+
+      
+
+      <form action="/login" method="POST" class="auth-form" id="loginForm" novalidate>
+        <div class="form-group ">
+          <label for="loginEmail">Email</label>
+          <input
+            type="email"
+            id="loginEmail"
+            name="email"
+            value=""
+            placeholder="you@example.com"
+            autocomplete="email"
+            required
+          />
+          <p class="field-error" id="loginEmailError"></p>
+        </div>
+
+        <div class="form-group ">
+          <label for="loginPassword">Password</label>
+          <div class="password-input-wrap">
+            <input
+              type="password"
+              id="loginPassword"
+              name="password"
+              placeholder="Enter your password"
+              autocomplete="current-password"
+              required
+            />
+            <button type="button" class="toggle-password" data-target="loginPassword" aria-label="Show password">
+              Show
+            </button>
+          </div>
+          <p class="field-error" id="loginPasswordError"></p>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block btn-lg">Log In</button>
+      </form>
+
+      <div class="demo-credentials">
+        <span>Demo account:</span> <code>demo@stridelab.com</code> / <code>Stride123</code>
+      </div>
+
+      <p class="auth-switch">
+        New to STRIDELAB? <a href="./signup.html">Create an account</a>
+      </p>
+      <p class="auth-back">
+        <a href="./index.html">&larr; Back to Landing Page</a>
+      </p>
+    </section>
+  </div>
+</main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="./index.html" class="brand-logo footer-logo">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="36" height="36" rx="10" fill="#FFFFFF"/>
+              <path d="M8 23.5C11.5 23.5 14.5 19.5 17.5 15.5C19.5 12.8 22.2 11.5 28 11.5" stroke="#FF5A36" stroke-width="3" stroke-linecap="round"/>
+              <path d="M8 24.5H27.5" stroke="#111214" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="logo-text logo-text-light">STRIDE<span>LAB</span></span>
+        </a>
+        <p class="footer-desc">
+          Precision footwear engineered for road, street, and trail. Designed to move effortlessly with you.
+        </p>
+      </div>
+
+      <div class="footer-links-group">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="./index.html">Landing Page</a></li>
+          <li><a href="./index.html#collection">3-Shoe Collection</a></li>
+          <li><a href="./login.html">Log In</a></li>
+          <li><a href="./signup.html">Sign Up</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social-group">
+        <h3>Follow us on</h3>
+        <div class="social-links">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span>Instagram</span>
+          </a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+            <span>Facebook</span>
+          </a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+            </svg>
+            <span>YouTube</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 STRIDELAB Footwear. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+  <script src="./js/validation.js"></script>
+<script>window.STRIDELAB_STATIC = true; window.STRIDELAB_BASE = "./";</script>
+  <script src="./js/static-auth.js"></script>
+</body>
+</html>
+

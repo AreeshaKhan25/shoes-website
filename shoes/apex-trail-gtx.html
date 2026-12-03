@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Trail GTX — STRIDELAB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo First -->
+      <a href="../index.html" class="brand-logo" aria-label="STRIDELAB Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="#111214"/>
+            <path d="M8 23.5C11.5 23.5 14.5 19.5 17.5 15.5C19.5 12.8 22.2 11.5 28 11.5" stroke="#FF5A36" stroke-width="3" stroke-linecap="round"/>
+            <path d="M8 24.5H27.5" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">STRIDE<span>LAB</span></span>
+      </a>
+
+      <!-- Navigation / Auth Buttons -->
+      <nav class="header-actions" aria-label="Account navigation">
+        
+          <a href="../login.html" class="btn btn-outline ">Log In</a>
+          <a href="../signup.html" class="btn btn-primary ">Sign Up</a>
+        
+      </nav>
+    </div>
+  </header>
+
+
+<main class="detail-main">
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">&larr; Back to All Shoes</a>
+      <span>/</span>
+      <span>All-Terrain Trail</span>
+      <span>/</span>
+      <span class="current">Apex Trail GTX</span>
+    </nav>
+
+    <section class="detail-layout">
+      <div class="detail-gallery">
+        <div class="detail-image-frame">
+          <span class="shoe-badge">Trail Ready</span>
+          <img src="../images/shoe-apex-trail.jpg" alt="Apex Trail GTX product detail" />
+        </div>
+      </div>
+
+      <div class="detail-info">
+        <div class="detail-meta-row">
+          <span class="shoe-category">All-Terrain Trail</span>
+          <span class="detail-rating">&#9733; 4.9 (142 reviews)</span>
+        </div>
+
+        <h1 class="detail-title">Apex Trail GTX</h1>
+        <p class="detail-price">$185.00</p>
+        <p class="detail-description">Built for unpredictable weather and technical terrain, the Apex Trail GTX wraps your foot in abrasion-resistant ripstop mesh with a waterproof membrane. Beneath, an integrated rock plate and deep multi-directional lugs deliver unshakeable confidence on mud, gravel, and slick granite.</p>
+
+        <div class="detail-selector-block">
+          <span class="selector-label">Colorway: <strong id="selectedColorLabel">Slate Navy / Sand / Amber</strong></span>
+          <div class="color-options" role="radiogroup" aria-label="Select colorway">
+            
+              <button
+                type="button"
+                class="option-pill color-pill is-selected"
+                data-color="Slate Navy / Sand / Amber">
+                Slate Navy / Sand / Amber
+              </button>
+            
+              <button
+                type="button"
+                class="option-pill color-pill "
+                data-color="Charcoal / Olive">
+                Charcoal / Olive
+              </button>
+            
+              <button
+                type="button"
+                class="option-pill color-pill "
+                data-color="Clay / Obsidian">
+                Clay / Obsidian
+              </button>
+            
+          </div>
+        </div>
+
+        <div class="detail-selector-block">
+          <span class="selector-label">Select Size (US): <strong id="selectedSizeLabel">US 9</strong></span>
+          <div class="size-grid" role="radiogroup" aria-label="Select shoe size">
+            
+              <button
+                type="button"
+                class="size-btn "
+                data-size="US 7">
+                7
+              </button>
+            
+              <button
+                type="button"
+                class="size-btn "
+                data-size="US 7.5">
+                7.5
+              </button>
+            
+              <button
+                type="button"
+                class="size-btn "
+                data-size="US 8">
+                8
+              </button>
+            
+              <button
+                type="button"
+                class="size-btn "
+                data-size="US 8.5">
+                8.5
+              </button>
+            
+              <button
+                type="button"
+                class="size-btn is-selected"
+                data-size="US 9">
+                9
+              </button>
+            
+              <button
+                type="button"
+                class="size-btn "
+                data-size="US 9.5">
+                9.5
+              </button>
+            
+              <button
+                type="button"
+                class="size-btn "
+                data-size="US 10">
+                10
+              </button>
+            
+              <button
+                type="button"
+                class="size-btn "
+                data-size="US 10.5">
+                10.5
+              </button>
+            
+              <button
+                type="button"
+                class="size-btn "
+                data-size="US 11">
+                11
+              </button>
+            
+              <button
+                type="button"
+                class="size-btn "
+                data-size="US 12">
+                12
+              </button>
+            
+          </div>
+        </div>
+
+        <div class="detail-actions">
+          <button type="button" class="btn btn-primary btn-lg btn-add-bag" id="addToBagBtn" data-shoe-name="Apex Trail GTX">
+            Add to Bag — $185
+          </button>
+          <a href="../index.html" class="btn btn-outline btn-lg">Back to Store</a>
+        </div>
+
+        <div class="bag-feedback" id="bagFeedback" role="status" aria-live="polite" hidden></div>
+
+        <div class="specs-card">
+          <h2>Technical Specifications</h2>
+          <dl class="specs-list">
+            
+              <div class="spec-row">
+                <dt>Weight</dt>
+                <dd>295 g (Men’s 9)</dd>
+              </div>
+            
+              <div class="spec-row">
+                <dt>Lug Depth</dt>
+                <dd>5 mm All-Terrain Grip</dd>
+              </div>
+            
+              <div class="spec-row">
+                <dt>Protection</dt>
+                <dd>Waterproof Ripstop &amp; Rock Plate</dd>
+              </div>
+            
+              <div class="spec-row">
+                <dt>Drop</dt>
+                <dd>6 mm</dd>
+              </div>
+            
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="related-section" aria-labelledby="relatedHeading">
+      <div class="section-header">
+        <h2 id="relatedHeading">More Shoes in the Collection</h2>
+        <a href="../index.html#collection" class="section-link">View All &rarr;</a>
+      </div>
+      <div class="shoe-grid shoe-grid-2">
+        
+          <a href="../shoes/aero-pulse-x1.html" class="shoe-card">
+            <div class="shoe-card-media">
+              <span class="shoe-badge">Best Seller</span>
+              <img src="../images/shoe-aero-pulse.jpg" alt="Aero Pulse X1" loading="lazy" />
+            </div>
+            <div class="shoe-card-body">
+              <div class="shoe-card-top">
+                <span class="shoe-category">Performance Running</span>
+                <span class="shoe-rating">&#9733; 4.9</span>
+              </div>
+              <h3 class="shoe-title">Aero Pulse X1</h3>
+              <div class="shoe-card-footer">
+                <span class="shoe-price">$165</span>
+                <span class="shoe-cta">View Details &rarr;</span>
+              </div>
+            </div>
+          </a>
+        
+          <a href="../shoes/urban-drift-low.html" class="shoe-card">
+            <div class="shoe-card-media">
+              <span class="shoe-badge">New Arrival</span>
+              <img src="../images/shoe-urban-drift.jpg" alt="Urban Drift Low" loading="lazy" />
+            </div>
+            <div class="shoe-card-body">
+              <div class="shoe-card-top">
+                <span class="shoe-category">Everyday Court</span>
+                <span class="shoe-rating">&#9733; 4.8</span>
+              </div>
+              <h3 class="shoe-title">Urban Drift Low</h3>
+              <div class="shoe-card-footer">
+                <span class="shoe-price">$140</span>
+                <span class="shoe-cta">View Details &rarr;</span>
+              </div>
+            </div>
+          </a>
+        
+      </div>
+    </section>
+  </div>
+</main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="../index.html" class="brand-logo footer-logo">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="36" height="36" rx="10" fill="#FFFFFF"/>
+              <path d="M8 23.5C11.5 23.5 14.5 19.5 17.5 15.5C19.5 12.8 22.2 11.5 28 11.5" stroke="#FF5A36" stroke-width="3" stroke-linecap="round"/>
+              <path d="M8 24.5H27.5" stroke="#111214" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="logo-text logo-text-light">STRIDE<span>LAB</span></span>
+        </a>
+        <p class="footer-desc">
+          Precision footwear engineered for road, street, and trail. Designed to move effortlessly with you.
+        </p>
+      </div>
+
+      <div class="footer-links-group">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="../index.html">Landing Page</a></li>
+          <li><a href="../index.html#collection">3-Shoe Collection</a></li>
+          <li><a href="../login.html">Log In</a></li>
+          <li><a href="../signup.html">Sign Up</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social-group">
+        <h3>Follow us on</h3>
+        <div class="social-links">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span>Instagram</span>
+          </a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+            <span>Facebook</span>
+          </a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+            </svg>
+            <span>YouTube</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 STRIDELAB Footwear. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/validation.js"></script>
+<script>window.STRIDELAB_STATIC = true; window.STRIDELAB_BASE = "../";</script>
+  <script src="../js/static-auth.js"></script>
+</body>
+</html>
+

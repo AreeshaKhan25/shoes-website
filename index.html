@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STRIDELAB — Modern Footwear Collection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo First -->
+      <a href="./index.html" class="brand-logo" aria-label="STRIDELAB Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="10" fill="#111214"/>
+            <path d="M8 23.5C11.5 23.5 14.5 19.5 17.5 15.5C19.5 12.8 22.2 11.5 28 11.5" stroke="#FF5A36" stroke-width="3" stroke-linecap="round"/>
+            <path d="M8 24.5H27.5" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">STRIDE<span>LAB</span></span>
+      </a>
+
+      <!-- Navigation / Auth Buttons -->
+      <nav class="header-actions" aria-label="Account navigation">
+        
+          <a href="./login.html" class="btn btn-outline ">Log In</a>
+          <a href="./signup.html" class="btn btn-primary ">Sign Up</a>
+        
+      </nav>
+    </div>
+  </header>
+
+
+<main>
+  
+
+  <!-- Hero Slider Section -->
+  <section class="hero-slider-section" aria-label="Featured Shoes Slider">
+    <div class="container">
+      <div class="slider-shell" id="heroSlider">
+        <div class="slider-track">
+          
+            <article class="slide is-active" data-slide-index="0" aria-hidden="false">
+              <div class="slide-content">
+                <span class="slide-eyebrow" style="--accent: #ff5a36">Performance Running</span>
+                <h1>Run Beyond Weight.</h1>
+                <p class="slide-subtext">Dual-density nitrogen foam meets breathable kinetic knit for effortless daily miles and race-day speed.</p>
+                <div class="slide-meta">
+                  <span class="slide-shoe-name">Aero Pulse X1</span>
+                  <span class="slide-price">$165</span>
+                </div>
+                <div class="slide-cta-row">
+                  <a href="./shoes/aero-pulse-x1.html" class="btn btn-primary btn-lg">Explore Aero Pulse X1</a>
+                  <a href="#collection" class="btn btn-ghost btn-lg">View All 3 Shoes</a>
+                </div>
+              </div>
+              <div class="slide-visual">
+                <div class="slide-glow" style="background: radial-gradient(circle, #ff5a3626 0%, transparent 68%);"></div>
+                <img src="./images/shoe-aero-pulse.jpg" alt="Aero Pulse X1 studio product view" loading="eager" />
+              </div>
+            </article>
+          
+            <article class="slide " data-slide-index="1" aria-hidden="true">
+              <div class="slide-content">
+                <span class="slide-eyebrow" style="--accent: #4a7c59">Everyday Court</span>
+                <h1>Tailored For The Street.</h1>
+                <p class="slide-subtext">Supple chalk leather, muted sage suede accents, and a natural gum sole designed to elevate every outfit.</p>
+                <div class="slide-meta">
+                  <span class="slide-shoe-name">Urban Drift Low</span>
+                  <span class="slide-price">$140</span>
+                </div>
+                <div class="slide-cta-row">
+                  <a href="./shoes/urban-drift-low.html" class="btn btn-primary btn-lg">Explore Urban Drift Low</a>
+                  <a href="#collection" class="btn btn-ghost btn-lg">View All 3 Shoes</a>
+                </div>
+              </div>
+              <div class="slide-visual">
+                <div class="slide-glow" style="background: radial-gradient(circle, #4a7c5926 0%, transparent 68%);"></div>
+                <img src="./images/shoe-urban-drift.jpg" alt="Urban Drift Low studio product view" loading="lazy" />
+              </div>
+            </article>
+          
+            <article class="slide " data-slide-index="2" aria-hidden="true">
+              <div class="slide-content">
+                <span class="slide-eyebrow" style="--accent: #d97706">All-Terrain Trail</span>
+                <h1>Conquer Every Surface.</h1>
+                <p class="slide-subtext">High-traction 5mm multi-directional lugs and ripstop weather shielding keep you planted on wet stone and steep switchbacks.</p>
+                <div class="slide-meta">
+                  <span class="slide-shoe-name">Apex Trail GTX</span>
+                  <span class="slide-price">$185</span>
+                </div>
+                <div class="slide-cta-row">
+                  <a href="./shoes/apex-trail-gtx.html" class="btn btn-primary btn-lg">Explore Apex Trail GTX</a>
+                  <a href="#collection" class="btn btn-ghost btn-lg">View All 3 Shoes</a>
+                </div>
+              </div>
+              <div class="slide-visual">
+                <div class="slide-glow" style="background: radial-gradient(circle, #d9770626 0%, transparent 68%);"></div>
+                <img src="./images/shoe-apex-trail.jpg" alt="Apex Trail GTX studio product view" loading="lazy" />
+              </div>
+            </article>
+          
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+          <div class="slider-dots" role="tablist" aria-label="Slide pagination">
+            
+              <button
+                type="button"
+                class="slider-dot is-active"
+                data-slide-to="0"
+                aria-label="Go to slide 1: Aero Pulse X1"
+                aria-selected="true">
+              </button>
+            
+              <button
+                type="button"
+                class="slider-dot "
+                data-slide-to="1"
+                aria-label="Go to slide 2: Urban Drift Low"
+                aria-selected="false">
+              </button>
+            
+              <button
+                type="button"
+                class="slider-dot "
+                data-slide-to="2"
+                aria-label="Go to slide 3: Apex Trail GTX"
+                aria-selected="false">
+              </button>
+            
+          </div>
+
+          <div class="slider-arrows">
+            <span class="slider-counter" id="sliderCounter">01 / 03</span>
+            <button type="button" class="slider-arrow" id="sliderPrev" aria-label="Previous slide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button type="button" class="slider-arrow" id="sliderNext" aria-label="Next slide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-Shoe Listing Section -->
+  <section class="collection-section" id="collection" aria-labelledby="collectionHeading">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-kicker">Signature Lineup</span>
+          <h2 id="collectionHeading">Featured Footwear Collection</h2>
+        </div>
+        <p class="section-subtitle">Select any shoe below to view specifications, sizing, and colorways.</p>
+      </div>
+
+      <div class="shoe-grid">
+        
+          <a href="./shoes/aero-pulse-x1.html" class="shoe-card" aria-label="Open details for Aero Pulse X1">
+            <div class="shoe-card-media">
+              <span class="shoe-badge">Best Seller</span>
+              <img src="./images/shoe-aero-pulse.jpg" alt="Aero Pulse X1" loading="lazy" />
+            </div>
+            <div class="shoe-card-body">
+              <div class="shoe-card-top">
+                <span class="shoe-category">Performance Running</span>
+                <span class="shoe-rating" aria-label="Rated 4.9 out of 5">
+                  &#9733; 4.9
+                </span>
+              </div>
+              <h3 class="shoe-title">Aero Pulse X1</h3>
+              <p class="shoe-tagline">Engineered propulsion with featherlight nitrogen cushioning.</p>
+              <div class="shoe-card-footer">
+                <span class="shoe-price">$165</span>
+                <span class="shoe-cta">View Details &rarr;</span>
+              </div>
+            </div>
+          </a>
+        
+          <a href="./shoes/urban-drift-low.html" class="shoe-card" aria-label="Open details for Urban Drift Low">
+            <div class="shoe-card-media">
+              <span class="shoe-badge">New Arrival</span>
+              <img src="./images/shoe-urban-drift.jpg" alt="Urban Drift Low" loading="lazy" />
+            </div>
+            <div class="shoe-card-body">
+              <div class="shoe-card-top">
+                <span class="shoe-category">Everyday Court</span>
+                <span class="shoe-rating" aria-label="Rated 4.8 out of 5">
+                  &#9733; 4.8
+                </span>
+              </div>
+              <h3 class="shoe-title">Urban Drift Low</h3>
+              <p class="shoe-tagline">Minimalist full-grain leather crafted for all-day city movement.</p>
+              <div class="shoe-card-footer">
+                <span class="shoe-price">$140</span>
+                <span class="shoe-cta">View Details &rarr;</span>
+              </div>
+            </div>
+          </a>
+        
+          <a href="./shoes/apex-trail-gtx.html" class="shoe-card" aria-label="Open details for Apex Trail GTX">
+            <div class="shoe-card-media">
+              <span class="shoe-badge">Trail Ready</span>
+              <img src="./images/shoe-apex-trail.jpg" alt="Apex Trail GTX" loading="lazy" />
+            </div>
+            <div class="shoe-card-body">
+              <div class="shoe-card-top">
+                <span class="shoe-category">All-Terrain Trail</span>
+                <span class="shoe-rating" aria-label="Rated 4.9 out of 5">
+                  &#9733; 4.9
+                </span>
+              </div>
+              <h3 class="shoe-title">Apex Trail GTX</h3>
+              <p class="shoe-tagline">Waterproof grip and armored stability for rugged elevation.</p>
+              <div class="shoe-card-footer">
+                <span class="shoe-price">$185</span>
+                <span class="shoe-cta">View Details &rarr;</span>
+              </div>
+            </div>
+          </a>
+        
+      </div>
+    </div>
+  </section>
+</main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="./index.html" class="brand-logo footer-logo">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="36" height="36" rx="10" fill="#FFFFFF"/>
+              <path d="M8 23.5C11.5 23.5 14.5 19.5 17.5 15.5C19.5 12.8 22.2 11.5 28 11.5" stroke="#FF5A36" stroke-width="3" stroke-linecap="round"/>
+              <path d="M8 24.5H27.5" stroke="#111214" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="logo-text logo-text-light">STRIDE<span>LAB</span></span>
+        </a>
+        <p class="footer-desc">
+          Precision footwear engineered for road, street, and trail. Designed to move effortlessly with you.
+        </p>
+      </div>
+
+      <div class="footer-links-group">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="./index.html">Landing Page</a></li>
+          <li><a href="./index.html#collection">3-Shoe Collection</a></li>
+          <li><a href="./login.html">Log In</a></li>
+          <li><a href="./signup.html">Sign Up</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social-group">
+        <h3>Follow us on</h3>
+        <div class="social-links">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+            <span>Instagram</span>
+          </a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+            <span>Facebook</span>
+          </a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+              <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+            </svg>
+            <span>YouTube</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 STRIDELAB Footwear. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="./js/main.js"></script>
+  <script src="./js/validation.js"></script>
+<script>window.STRIDELAB_STATIC = true; window.STRIDELAB_BASE = "./";</script>
+  <script src="./js/static-auth.js"></script>
+</body>
+</html>
+
